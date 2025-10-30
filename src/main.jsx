@@ -2,7 +2,9 @@ import { StrictMode } from "react";
 import ColorChanger from "./App";
 
 <StrictMode>
+  <div>
   <ColorChanger>
+  <div/>
 
   </ColorChanger>
 
@@ -12,6 +14,8 @@ import ColorChanger from "./App";
   </ToggleText>
 
   <Counter>
+    
+    
     
   </Counter>
 </StrictMode>
